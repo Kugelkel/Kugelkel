@@ -1,7 +1,7 @@
 &nbsp;&nbsp;
 # 🔥 안녕하세요 Keon Jang입니다
 
-**&nbsp;&nbsp;Tableau 대시보드 개발과 고객 맞춤형 교육을 제공하는 4년차 BI 컨설턴트
+**&nbsp;&nbsp; DB 및 대시보드 개발과 고객 맞춤형 교육을 제공하는 5년차 BI 컨설턴트
 &nbsp;&nbsp;**
 <br>
 <br>
@@ -14,6 +14,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2022.12 ~ now (4년 1개월) &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; BI 컨설턴트
 <br>
 <br>
+
+&nbsp;&nbsp;**DB 구축 및 마트 개발**
+<br>&nbsp;&nbsp;- 현대자동차 해외법인 CRMDB 구축 프로젝트 (26.05 ~ 26.12, 약 8개월)
 
 &nbsp;&nbsp;**시각화 대시보드 및 마트 개발**
 <br>&nbsp;&nbsp;- 넥센 타이어 글로벌 CRM 구축 4차 프로젝트 (25.10 ~ 26.01, 약 4개월)
